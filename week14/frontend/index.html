@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Week 14 — Browser CRUD</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Category & Item Management</h1>
+
+  <!-- CATEGORIES -->
+  <h2>Categories</h2>
+  <form id="catForm">
+    <input type="text" id="catName" placeholder="Category name" required>
+    <button type="submit">Add Category</button>
+  </form>
+  <div id="catList"></div>
+
+  <!-- ITEMS -->
+  <h2>Items</h2>
+  <form id="itemForm">
+    <input type="text" id="itemName" placeholder="Item name" required>
+    <input type="text" id="itemDesc" placeholder="Description">
+    <select id="itemCat" required>
+      <option value="">-- Select Category --</option>
+    </select>
+    <button type="submit">Add Item</button>
+  </form>
+  <div id="itemList"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
